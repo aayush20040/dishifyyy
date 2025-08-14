@@ -7,7 +7,7 @@ const LightTheme = {
     text: "black",
   },
   images: {
-    logo: require("../assets/logo.png"),
+    logo: require("../assets/WhiteLogo.png"),
   },
 };
 
@@ -19,7 +19,7 @@ const DarkTheme = {
     text: "white",
   },
   images: {
-    logo: require("../assets/logodark.jpg"),
+    logo: require("../assets/BlackLogo.png"),
   },
 };
 export { LightTheme, DarkTheme };
