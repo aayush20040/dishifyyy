@@ -21,9 +21,9 @@ const Dietarypref = ({navigation}) => {
   
 const toggleSelection = (item) => {
     if (selectedData.includes(item)) {
-      setSelectedData(selectedData.filter((i) => i !== item)); // remove
+      setSelectedData(selectedData.filter((i) => i !== item)); 
     } else {
-      setSelectedData([...selectedData, item]); // add
+      setSelectedData([...selectedData, item]); 
     }
   };
 console.log(selectedData);
@@ -134,3 +134,4 @@ console.log(selectedData);
 };
 
 export default Dietarypref;
+
